@@ -2,7 +2,7 @@ require:
   - rubocop-performance
 
 AllCops:
-  TargetRubyVersion: 3.4
+  TargetRubyVersion: 4.1
   Exclude:
     - 'bin/**/*'
     - 'vendor/**/*'
